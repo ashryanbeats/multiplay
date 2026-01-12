@@ -5,7 +5,6 @@ export default function GamesPage() {
   return (
     <AppShell
       breadcrumbs={[
-        { label: "Home", href: "/" },
         { label: "Games" },
       ]}
     >

@@ -27,7 +27,6 @@ export default async function GamePlayPage({ searchParams }: PageProps) {
   return (
     <AppShell
       breadcrumbs={[
-        { label: "Home", href: "/" },
         { label: "Games", href: "/games" },
         { label: "Play" },
       ]}

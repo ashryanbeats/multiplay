@@ -42,7 +42,6 @@ export default async function TablePracticePage({
   return (
     <AppShell
       breadcrumbs={[
-        { label: "Home", href: "/" },
         { label: "Tables", href: "/tables" },
         { label: `${table}s table`, href: `/tables/${table}` },
         { label: modeLabel },

@@ -20,7 +20,6 @@ export default async function TablePage({ params }: PageProps) {
   return (
     <AppShell
       breadcrumbs={[
-        { label: "Home", href: "/" },
         { label: "Tables", href: "/tables" },
         { label: `${table}s table` },
       ]}
