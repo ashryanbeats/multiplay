@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Atkinson_Hyperlegible, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
 
@@ -18,7 +18,6 @@ export const metadata: Metadata = {
   title: "Multiplay",
   description: "Multiplay helps kids practice times tables and play quick math games.",
   manifest: "/favicon/site.webmanifest",
-  themeColor: "#f8fafc",
   appleWebApp: {
     capable: true,
     title: "Multiplay",
@@ -40,6 +39,13 @@ export const metadata: Metadata = {
     shortcut: "/favicon/favicon.ico",
     apple: "/favicon/apple-touch-icon.png",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#f8fafc",
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({

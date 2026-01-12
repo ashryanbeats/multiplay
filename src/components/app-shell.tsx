@@ -20,10 +20,10 @@ export function AppShell({
   breadcrumbs = [],
 }: AppShellProps) {
   return (
-    <div className="relative min-h-screen overflow-hidden bg-gradient-to-br from-amber-50 via-sky-50 to-rose-50 text-slate-900">
+    <div className="relative min-h-screen min-h-[100dvh] overflow-hidden bg-gradient-to-br from-amber-50 via-sky-50 to-rose-50 text-slate-900">
       <div className="pointer-events-none absolute -top-32 right-[-10%] h-[22rem] w-[22rem] rounded-full bg-[radial-gradient(circle,rgba(250,204,21,0.35),rgba(250,204,21,0))]" />
       <div className="pointer-events-none absolute -bottom-40 left-[-10%] h-[28rem] w-[28rem] rounded-full bg-[radial-gradient(circle,rgba(34,211,238,0.28),rgba(34,211,238,0))]" />
-      <div className="relative mx-auto flex min-h-screen w-full max-w-5xl flex-col px-6 py-8 md:px-10">
+      <div className="relative mx-auto flex min-h-screen min-h-[100dvh] w-full max-w-5xl flex-col px-6 py-8 md:px-10">
         <header className="flex flex-col gap-2">
           <Link
             href="/"
